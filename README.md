@@ -119,8 +119,8 @@ npm run lint        # проверка серверного и клиентск�
 
 | Часть | Ассистент и фактический запрос | Изменённый файл и что принято | Результат проверки |
 |---|---|---|---|
-| React | Kimi: «Создай React + TypeScript клиент для книжного журнала: App как страница, отдельные BookForm и BookList, GET/POST /api/books, состояния loading/empty/error, добавление записи без перезагрузки. Добавь поиск по названию и автору, сортировку и счётчик». | `client/src/App.tsx`, `components/BookForm.tsx`, `BookList.tsx`, `ListControls.tsx`, `api/books.ts`: приняты компоненты, состояния, GET/POST и обновление списка ответом сервера. | GET, POST и обновление ниже; поиск и сортировка в дополнении 3. |
-| NestJS | Kimi: «Создай NestJS + TypeScript API для одной коллекции книг. Нужны функциональный BooksModule, BooksController и BooksService, массив записей в сервисе, GET /books и POST /books. Принимай title и author, обрезай пробелы и возвращай 400 для пустой строки и строки из пробелов без изменения массива». | `server/src/books/*`, `app.module.ts`, `app.setup.ts`, `main.ts`: приняты модуль, контроллер, сервис, in-memory массив и Zod-схема. | 5 e2e-тестов пройдены; проверки ниже. |
+| React | Kimi: «Добавь в React форму книги. После POST /api/books сразу покажи её в списке без перезагрузки». | `client/src/App.tsx`, `components/BookForm.tsx`, `BookList.tsx`, `ListControls.tsx`, `api/books.ts`: приняты компоненты, состояния, GET/POST и обновление списка ответом сервера. | GET, POST и обновление ниже; поиск и сортировка в дополнении 3. |
+| NestJS | Kimi: «Добавь в NestJS POST /books. Сохраняй книгу в массив сервиса и проверяй, что title и author не пустые». | `server/src/books/*`, `app.module.ts`, `app.setup.ts`, `main.ts`: приняты модуль, контроллер, сервис, in-memory массив и Zod-схема. | 5 e2e-тестов пройдены; проверки ниже. |
 
 ## Проверки приложения
 
